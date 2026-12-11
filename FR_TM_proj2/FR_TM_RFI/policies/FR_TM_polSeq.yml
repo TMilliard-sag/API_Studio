@@ -1,0 +1,69 @@
+kind: DataPowerAssembly
+apiVersion: api.ibm.com/v1
+metadata:
+  name: FR_TM_polSeq
+  namespace: FR_TM_proj2
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - datapower
+spec:
+  x-ibm-configuration:
+    gateway: datapower-api-gateway
+    assembly:
+      execute:
+        - map:
+            inputs:
+              orderId:
+                schema:
+                  type: integer
+                  format: int64
+                variable: request.parameters.orderId
+            outputs: {}
+            actions: []
+            version: 2.1.0
+            title: map
+            options:
+              mapEmulateV4EmptyJSONObject: false
+              mapEmulateV4DefaultRequiredProps: false
+              mapEnablePostProcessingJSON: false
+              mapReferenceLimit: 1
+        - invoke:
+            backend-type: detect
+            header-control:
+              type: blocklist
+              values: []
+            parameter-control:
+              type: allowlist
+              values: []
+            http-version: HTTP/1.1
+            timeout: 60
+            verb: keep
+            chunked-uploads: true
+            persistent-connection: true
+            cache-response: protocol
+            cache-ttl: 900
+            graphql-send-type: detect
+            websocket-upgrade: false
+            version: 2.3.0
+            title: invoke
+            target-url: /api/v3$(request.path)
+        - ratelimit:
+            version: 2.4.0
+            title: ratelimit
+            source: plan-default
+            burst-limit:
+              - name: ''
+                operation: consume
+            count-limit:
+              - name: ''
+                operation: inc
+            rate-limit:
+              - name: ''
+                operation: consume
+    phase: realized
+    enforced: true
+    testable: true
+    cors:
+      enabled: true
