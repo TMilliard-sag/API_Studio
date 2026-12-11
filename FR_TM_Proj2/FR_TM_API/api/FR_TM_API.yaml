@@ -1,0 +1,13 @@
+kind: API
+apiVersion: api.ibm.com/v1
+metadata:
+  name: FR_TM_API
+  version: '1.0'
+  namespace: FR_TM_Proj2
+  tags: []
+  type: REST
+spec:
+  api-spec:
+    $path: ./fr_tm_api-spec.json
+  policy-sequence:
+    - $ref: FR_TM_Proj2:FR_TM_PolSeq:1.0

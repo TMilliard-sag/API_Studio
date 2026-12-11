@@ -1,0 +1,11 @@
+kind: SetMediaType
+apiVersion: api.ibm.com/v1
+metadata:
+  name: setMedia
+  namespace: FR_TM_Proj2
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - webMethods
+spec: {}

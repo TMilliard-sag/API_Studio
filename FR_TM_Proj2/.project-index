@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "138eeb1b-ee3a-4f17-bba2-e688e86b6033:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/policies/invoke-FR_TM_PolSeq.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796987769132,
+      "schemaVersion": 1,
+      "kind": "Invoke",
+      "name": "invoke-FR_TM_PolSeq",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "4738191490796454"
+    },
+    {
+      "id": "8f91ccf0-c999-4bed-b426-8631bf4a19fe:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/policies/inbound.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796996864224,
+      "schemaVersion": 1,
+      "kind": "InboundMessaging",
+      "name": "inbound",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "3fa14be46bb034c0"
+    },
+    {
+      "id": "acf1f22b-876c-4628-9802-ff1df9fd5387:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/api/fr_tm_api-spec.json",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796987767473,
+      "schemaVersion": 1
+    },
+    {
+      "id": "b019e2d7-9292-40f0-9bc5-53a82eb761ea:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/api/FR_TM_API.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796987770478,
+      "schemaVersion": 1,
+      "kind": "API",
+      "name": "FR_TM_API",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "6c148908c8c942cf"
+    },
+    {
+      "id": "ba3bd0c7-ceb6-41c7-a592-3c52292874df:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/policies/setMedia.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796996895858,
+      "schemaVersion": 1,
+      "kind": "SetMediaType",
+      "name": "setMedia",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "9a1f864d48fac350"
+    },
+    {
+      "id": "e22c23e6-9735-414e-ac52-0a9baeb4acc3:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/policies/ReqTrans.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796996982904,
+      "schemaVersion": 1,
+      "kind": "TransformRequest",
+      "name": "ReqTrans",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "7f9ed607ad74bb0a"
+    },
+    {
+      "id": "e5029b82-2635-44cf-bfa0-f548e56db103:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/.project-index",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796996711441,
+      "schemaVersion": 1
+    },
+    {
+      "id": "efd3ef20-63be-444a-8a3a-3cebc5565b8e:0",
+      "projectId": "DnmkO8fF",
+      "filePath": "FR_TM_Proj2/FR_TM_API/policies/FR_TM_PolSeq.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796996925516,
+      "schemaVersion": 1,
+      "kind": "StagedPolicySequence",
+      "name": "FR_TM_PolSeq",
+      "namespace": "FR_TM_Proj2",
+      "version": "1.0",
+      "contentHash": "b99896003cd1fe64"
+    }
+  ],
+  "edges": [
+    {
+      "id": "153eb744-ab60-4247-933c-6ed0253a5dc8",
+      "projectId": "DnmkO8fF",
+      "sourceNodeId": "efd3ef20-63be-444a-8a3a-3cebc5565b8e:0",
+      "targetNodeId": "e22c23e6-9735-414e-ac52-0a9baeb4acc3:0",
+      "targetRefType": "same-project",
+      "targetRefString": "FR_TM_Proj2:ReqTrans:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796996925518,
+      "lastValidated": 1796996982915
+    },
+    {
+      "id": "17f78303-ef41-4a06-8399-4fd3a79fbcee",
+      "projectId": "DnmkO8fF",
+      "sourceNodeId": "efd3ef20-63be-444a-8a3a-3cebc5565b8e:0",
+      "targetNodeId": "138eeb1b-ee3a-4f17-bba2-e688e86b6033:0",
+      "targetRefType": "same-project",
+      "targetRefString": "FR_TM_Proj2:invoke-FR_TM_PolSeq:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796987769770,
+      "lastValidated": 1796987769770
+    },
+    {
+      "id": "3df8a6ce-100f-4019-8c89-b540ad21f4cd",
+      "projectId": "DnmkO8fF",
+      "sourceNodeId": "b019e2d7-9292-40f0-9bc5-53a82eb761ea:0",
+      "targetNodeId": "acf1f22b-876c-4628-9802-ff1df9fd5387:0",
+      "targetRefType": "same-project",
+      "targetRefString": "./fr_tm_api-spec.json",
+      "targetRefKind": "support",
+      "isValid": true,
+      "createdAt": 1796987768461,
+      "lastValidated": 1796987768461
+    },
+    {
+      "id": "97dcf977-de0a-4118-a78f-198d9b16123a",
+      "projectId": "DnmkO8fF",
+      "sourceNodeId": "b019e2d7-9292-40f0-9bc5-53a82eb761ea:0",
+      "targetNodeId": "efd3ef20-63be-444a-8a3a-3cebc5565b8e:0",
+      "targetRefType": "same-project",
+      "targetRefString": "FR_TM_Proj2:FR_TM_PolSeq:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796987770481,
+      "lastValidated": 1796996925520
+    },
+    {
+      "id": "c98551a0-10af-4c8d-be9f-5c72e9f72277",
+      "projectId": "DnmkO8fF",
+      "sourceNodeId": "efd3ef20-63be-444a-8a3a-3cebc5565b8e:0",
+      "targetNodeId": "ba3bd0c7-ceb6-41c7-a592-3c52292874df:0",
+      "targetRefType": "same-project",
+      "targetRefString": "FR_TM_Proj2:setMedia:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796996896729,
+      "lastValidated": 1796996896729
+    }
+  ]
+}

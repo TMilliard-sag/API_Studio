@@ -1,0 +1,17 @@
+kind: StagedPolicySequence
+apiVersion: api.ibm.com/v1
+metadata:
+  name: FR_TM_PolSeq
+  namespace: FR_TM_Proj2
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - webMethods
+spec:
+  routing:
+    - $ref: FR_TM_Proj2:invoke-FR_TM_PolSeq:1.0
+  transport:
+    - $ref: FR_TM_Proj2:setMedia:1.0
+  req-processing:
+    - $ref: FR_TM_Proj2:ReqTrans:1.0

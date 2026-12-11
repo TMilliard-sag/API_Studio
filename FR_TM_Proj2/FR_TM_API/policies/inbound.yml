@@ -1,0 +1,14 @@
+kind: InboundMessaging
+apiVersion: api.ibm.com/v1
+metadata:
+  name: inbound
+  namespace: FR_TM_Proj2
+  version: '1.0'
+  tags: []
+  labels:
+    gatewayTypes:
+      - webMethods
+spec:
+  rest:
+    alias: ''
+    source: []
