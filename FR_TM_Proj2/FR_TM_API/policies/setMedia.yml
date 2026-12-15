@@ -8,4 +8,5 @@ metadata:
   labels:
     gatewayTypes:
       - webMethods
-spec: {}
+spec:
+  defaultContentType: text/plan
