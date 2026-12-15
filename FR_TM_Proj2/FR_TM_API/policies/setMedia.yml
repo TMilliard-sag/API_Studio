@@ -9,4 +9,4 @@ metadata:
     gatewayTypes:
       - webMethods
 spec:
-  defaultContentType: text/plan
+  defaultContentType: text/csv
